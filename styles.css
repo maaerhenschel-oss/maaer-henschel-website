@@ -42,3 +42,20 @@
 .offer-banner span{font-weight:normal}
 .discount-line strong{color:#28733b}
 @media(max-width:480px){.order-control-row{align-items:flex-start;flex-direction:column}.offer-banner{font-size:12px}}
+
+/* Cart readability and mobile layout fix */
+.cart-panel{overflow-y:auto;overscroll-behavior:contain}
+.cart-head{flex:0 0 auto;padding-bottom:10px}
+.cart-items{flex:0 0 auto;min-height:96px;max-height:30vh;overflow-y:auto;padding:12px 0}
+.cart-row{align-items:center;gap:14px;padding:15px 2px;font-size:15px;line-height:1.45}
+.cart-row strong{font-size:16px;line-height:1.35}
+.qty-controls{gap:10px;flex:0 0 auto;font-size:15px}
+.qty-controls button{width:32px;height:32px;font-size:19px;border-radius:4px}
+.cart-bottom{flex:0 0 auto}
+@media(max-width:480px){
+  .cart-panel{padding:20px 18px;max-height:100dvh}
+  .cart-items{max-height:26vh;min-height:88px}
+  .cart-row{font-size:14px;padding:13px 0}
+  .cart-row strong{font-size:15px}
+  .qty-controls button{width:34px;height:34px}
+}
